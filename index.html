@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="دليل عربي لاكتشاف أدوات الذكاء الاصطناعي وتعلم استخدامها.">
+  <title>دليل AI | اكتشف أدوات الذكاء الاصطناعي</title>
+  <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+<header>
+  <div class="container nav">
+    <a class="brand" href="#"><span class="brand-mark">AI</span><span>دليل <span class="gradient">AI</span></span></a>
+    <nav class="nav-links"><a href="#tools">الأدوات</a><a href="#categories">التصنيفات</a><a href="#learn">كيف تستخدم الدليل؟</a></nav>
+    <a class="secondary" href="#tools">اكتشف الأدوات</a>
+  </div>
+</header>
+<main>
+  <div class="container hero">
+    <span class="eyebrow">✦ بوابتك لاكتشاف الذكاء الاصطناعي</span>
+    <h1>اعثر على الأداة المناسبة،<br><span class="gradient">وحوّل فكرتك إلى إنجاز</span></h1>
+    <p>دليل عربي يجمع أدوات الذكاء الاصطناعي في مكان واحد، مع شرح مبسط يساعدك على اختيار الأداة المناسبة لمجالك.</p>
+    <div class="search-wrap">
+      <input id="searchInput" type="search" placeholder="ابحث عن أداة أو مجال...">
+      <button id="searchBtn">بحث</button>
+    </div>
+    <div class="stats">
+      <div><strong id="toolCount">6</strong>أداة</div>
+      <div><strong>6</strong>مجالات متنوعة</div>
+      <div><strong>مجاني</strong>للاستكشاف</div>
+    </div>
+  </div>
+
+  <section class="container" id="categories">
+    <div class="section-head"><div><h2>تصفح حسب المجال</h2><p class="sub">اختر المجال لعرض الأدوات المرتبطة به.</p></div></div>
+    <div class="categories" id="categoryList">
+      <button class="chip active" data-category="الكل">الكل</button>
+      <button class="chip" data-category="المفضلة">★ المفضلة</button>
+      <button class="chip" data-category="الكتابة">الكتابة</button>
+      <button class="chip" data-category="التصميم">التصميم</button>
+      <button class="chip" data-category="البرمجة">البرمجة</button>
+      <button class="chip" data-category="الفيديو">الفيديو</button>
+      <button class="chip" data-category="التعليم">التعليم</button>
+      <button class="chip" data-category="الإنتاجية">الإنتاجية</button>
+    </div>
+  </section>
+
+  <section class="container" id="tools">
+    <div class="section-head"><div><h2>أدوات تستحق التجربة</h2><p class="sub">نماذج أولية قابلة للتوسّع — تحقق من تفاصيل الخطة في الموقع الرسمي.</p></div></div>
+    <div class="toolbar"><span id="resultCount"></span><select id="sortSelect" aria-label="ترتيب الأدوات"><option value="default">الترتيب الافتراضي</option><option value="name">الاسم: أ إلى ي</option></select></div>
+    <div class="grid" id="toolsGrid"></div>
+    <div class="empty" id="emptyState">لم نعثر على أدوات مطابقة. جرّب كلمة بحث أخرى أو اختر تصنيفاً مختلفاً.</div>
+  </section>
+
+  <section class="container" id="learn">
+    <div class="guide">
+      <div class="guide-box">
+        <h3>كيف تستفيد من الدليل؟</h3>
+        <p>ابدأ بتحديد المهمة التي تريد إنجازها، ثم اختر المجال واستعرض الأدوات المتاحة. افتح صفحة الشرح لمعرفة الاستخدامات والخطوات المقترحة.</p>
+        <ul><li>اقرأ وصف الأداة قبل فتحها.</li><li>راجع الأسعار والحدود من الموقع الرسمي.</li><li>لا ترفع بياناتك الخاصة إلى أدوات لا تثق بها.</li></ul>
+      </div>
+      <div class="guide-box">
+        <h3>معلومة مهمة</h3>
+        <p>بعض الأدوات تقدم استخداماً مجانياً محدوداً، وبعضها يحتاج إلى اشتراك لبعض الميزات. وجود الأداة في الدليل لا يعني أن جميع خصائصها مجانية.</p>
+        <div class="notice">هذه نسخة أولية تجريبية. سنضيف لاحقاً صفحات تفصيلية ودروساً عربية وتحديثات موثقة لكل أداة.</div>
+      </div>
+    </div>
+  </section>
+</main>
+<footer><div class="container">دليل AI — © 2026 عبدالعزيز جمال. جميع الحقوق محفوظة للتصميم والبرمجة الأصلية.<span id="year" hidden></span></div></footer>
+
+<div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <div class="modal-head"><h2 id="modalTitle"></h2><button class="close" id="closeModal">إغلاق</button></div>
+    <div id="modalBody"></div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
